@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Digi" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#7057E8</item>
+        <item name="colorSecondary">#7057E8</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
